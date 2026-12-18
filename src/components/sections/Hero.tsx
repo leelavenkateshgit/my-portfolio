@@ -88,7 +88,7 @@ export default function Hero() {
                             className="flex items-center justify-center gap-6"
                         >
                             <SocialLink href="https://github.com/leelavenkateshgit" icon={<Github />} hoverColor="hover:text-cyan-400 hover:glow-cyan" />
-                            <SocialLink href="https://www.linkedin.com/in/leela-venkatesh-1a2b3c" icon={<Linkedin />} hoverColor="hover:text-blue-400 hover:glow-cyan" />
+                            <SocialLink href="https://www.linkedin.com/in/leela-venkatesh-akuarathi/" icon={<Linkedin />} hoverColor="hover:text-blue-400 hover:glow-cyan" />
                             <SocialLink href="mailto:akurathileelavenkatesh@gmail.com" icon={<Mail />} hoverColor="hover:text-purple-400 hover:glow-purple" />
                         </motion.div>
                     </motion.div>
